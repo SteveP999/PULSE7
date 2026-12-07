@@ -84,13 +84,13 @@
     "albumOrder": 12,
     "albumCover": "images/covers/pulse7-endless-echo-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/pulse7-final-take-cover-corrected-(1).png",
     "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -98,5 +98,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "pulse7-reflex",
+    "num": "01",
+    "title": "Reflex",
+    "artist": "PULSE7",
+    "album": "Endless Echo",
+    "trackNumber": 99,
+    "albumOrder": 99,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/pulse7-reflex-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/fjejha2gzgexs9gd2az3n/pulse7-reflex-MP3-mastered.mp3?rlkey=sq802ekrnbm5oy7xo7vsa3puj&st=qhx64fu3&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/fjejha2gzgexs9gd2az3n/pulse7-reflex-MP3-mastered.mp3?rlkey=sq802ekrnbm5oy7xo7vsa3puj&st=qhx64fu3&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
