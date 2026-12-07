@@ -11,14 +11,18 @@
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/pulse7-signal-locked-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/49isq5ehrm5fxftjgbbdt/PULSE7-Signal-Locked-Mastered-MP3.mp3?rlkey=ewxlecqcld0za18lgj3e4nylb&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/49isq5ehrm5fxftjgbbdt/PULSE7-Signal-Locked-Mastered-MP3.mp3?rlkey=ewxlecqcld0za18lgj3e4nylb&raw=1",
+    "audio": "https://www.dropbox.com/scl/fi/wbhj4uwoehrhha5ilij88/PULSE7-locked-in-the-lights-MP3-mastered.mastered.mp3?rlkey=hw51uoix2ey5up7w85pghfek8&st=035j7ms3&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/wbhj4uwoehrhha5ilij88/PULSE7-locked-in-the-lights-MP3-mastered.mastered.mp3?rlkey=hw51uoix2ey5up7w85pghfek8&st=035j7ms3&raw=1",
     "videos": [],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "twonights",
